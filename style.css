@@ -2,10 +2,20 @@
     padding:0px;
     margin:0px;
     text-align:center;
+    font-family:sans-serif;
+    color:white;
 }
 
 h1{
-    text-align:center;
+    margin:1rem;
+}
+
+button{
+    caret-color:transparent;
+}
+
+body{
+    background-color:#8895B3;
 }
 
 .container{
@@ -21,10 +31,53 @@ h1{
     width:60vmin;
     display:flex;
     flex-wrap:wrap;
+    gap:1.5vmin;
 }
 
 
 .box{
     height:18vmin;
     width:18vmin;
+    background-color:#8E94F2;
+    font-size:2rem;
+    border:none;
+    box-shadow:0 0 1rem rgba(0,0,0,0.2);
+    border-radius:1.2rem;
+}
+
+#resetBtn{
+    background-color:#9FA0FF;
+    padding:1rem;
+    font-size:1rem;
+    font-weight:bold;
+    border-radius:0.8rem;
+    border:none;
+}
+
+#newBtn{
+    background-color:#9FA0FF;
+    padding:1rem;
+    font-size:1rem;
+    font-weight:bold;
+    border-radius:1rem;
+    border:none;
+}
+
+.msgContainer{
+    height:100vmin;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:2rem;
+}
+#msgWinner{
+    font-size:5vmin;
+    color:white;
+    font-weight:bold;
+}
+
+
+.hide{
+    display:none;
 }

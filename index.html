@@ -7,25 +7,36 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!--Heading-->
-    <h1>Tik Tak Toe</h1>
 
-    <!--Conatianer that Hold Game-->
-    <div class="container">
-        
-        <!--Game Boxex-->
-        <div class="game">
-            <button  class="box" id="1">x</button>
-            <button  class="box" id="2">x</button>
-            <button  class="box" id="3">x</button>
-            <button  class="box" id="4">x</button>
-            <button  class="box" id="5">x</button>
-            <button  class="box" id="6">x</button>
-            <button  class="box" id="7">x</button>
-            <button  class="box" id="8">x</button>
-            <button  class="box" id="9">x</button>
-        </div>
+    <!--Winner Message-->
+    <div class="msgContainer hide">
+        <p id="msgWinner">Winner</p>
+        <!--New Game Button-->
+        <button id="newBtn">New Game</button>
     </div>
-    
+
+    <main>
+        <!--Heading-->
+        <h1>Tik Tak Toe</h1>
+
+        <!--Conatianer that Hold Game-->
+        <div class="container">
+            <!--Game Boxex-->
+            <div class="game">
+                <button  class="box"></button>
+                <button  class="box"></button>
+                <button  class="box"></button>
+                <button  class="box"></button>
+                <button  class="box"></button>
+                <button  class="box"></button>
+                <button  class="box"></button>
+                <button  class="box"></button>
+                <button  class="box"></button>
+            </div>
+        </div>
+        <!--Reset Button-->
+        <button id="resetBtn">Reset Button</button>
+    </main>
+    <script src="scripts.js"></script>
 </body>
 </html>
